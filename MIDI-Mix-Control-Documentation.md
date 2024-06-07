@@ -55,6 +55,8 @@ After download, just press the "Install to Engine" button and choose the right v
 
 ## Usage Guide
 
+If you would like a sample project you can test the plugin on to experience the steps outlined below, please [download the correct version of MIDI Mix Playground sample project here](https://drive.google.com/drive/folders/1XPoJcuZaC_ce81pPnAVX-dO0jBvkcc34) and open it in Unreal Engine.
+
 ### 4.1 User Interface Overview
 
 ### 5.2 User Authentication
