@@ -1,97 +1,97 @@
 # Midi Mix Control Documentation
 
-Introduction
+## Introduction
 
-1.1 Purpose
+### 1.1 Purpose
 
 Midi Mix Control is an Unreal Engine 5 based Editor Utility Widget plugin, that enables a user to control their audio modulation system with their midi controllers.
 
-1.2 Scope
+### 1.2 Scope
 
-1.3 Audience
+### 1.3 Audience
 
-System Overview
+## System Overview
 
-2.1 Architecture
+### 2.1 Architecture
 
-2.2 Technologies Used
+### 2.2 Technologies Used
 
-2.3 Dependencies
+### 2.3 Dependencies
 
-Installation Guide
+## Installation Guide
 
-3.1 Prerequisites
+### 3.1 Prerequisites
 
-3.2 System Requirements
+### 3.2 System Requirements
 
-3.3 Installation Steps
+### 3.3 Installation Steps
 
-Configuration Guide
+## Configuration Guide
 
-4.1 Configuration Parameters
+### 4.1 Configuration Parameters
 
-4.2 Environment Setup
+### 4.2 Environment Setup
 
-4.3 External Services Integration
+### 4.3 External Services Integration
 
-Usage Guide
+## Usage Guide
 
-5.1 User Interface Overview
+### 5.1 User Interface Overview
 
-5.2 User Authentication
+### 5.2 User Authentication
 
-5.3 Core Functionality
+### 5.3 Core Functionality
 
-5.4 Advanced Features
+### 5.4 Advanced Features
 
-5.5 Troubleshooting
+### 5.5 Troubleshooting
 
-API Documentation
+## API Documentation
 
-6.1 Endpoints
+### 6.1 Endpoints
 
-6.2 Request and Response Formats
+### 6.2 Request and Response Formats
 
-6.3 Authentication and Authorization
+### 6.3 Authentication and Authorization
 
-Database Schema
+## Database Schema
 
-7.1 Entity-Relationship Diagram
+### 7.1 Entity-Relationship Diagram
 
-7.2 Table Definitions
+### 7.2 Table Definitions
 
-7.3 Relationships and Constraints
+### 7.3 Relationships and Constraints
 
-Testing
+## Testing
 
-8.1 Test Plan
+### 8.1 Test Plan
 
-8.2 Test Cases
+### 8.2 Test Cases
 
-8.3 Test Results
+### 8.3 Test Results
 
-Deployment
+## Deployment
 
-9.1 Deployment Process
+### 9.1 Deployment Process
 
-9.2 Release Notes
+### 9.2 Release Notes
 
-9.3 Known Issues and Limitations
+### 9.3 Known Issues and Limitations
 
-Support and Maintenance
+## Support and Maintenance
 
-10.1 Troubleshooting Guide
+### 10.1 Troubleshooting Guide
 
-10.2 Frequently Asked Questions (FAQs)
+### 10.2 Frequently Asked Questions (FAQs)
 
-10.3 Contact Information
+### 10.3 Contact Information
 
-Change Log
+## Change Log
 
-11.1 Version History
+### 11.1 Version History
 
-11.2 Change Summary
+### 11.2 Change Summary
 
-Glossary
+## Glossary
 
-12.1 Terms and Definitions
+### 12.1 Terms and Definitions
