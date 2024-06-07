@@ -108,19 +108,36 @@ While controller and fader assignments are preserved between editor sessions, th
 Afterward, you can easily save different variations of your mix to other profile indexes by using the MIDI Mix Control interface itself.
 
 
-
 ## Support and Maintenance
 
 ### 5.1 Frequently Asked Questions (FAQs)
 
+   **Can I use this to connect/auto-assign my MIDI controllers to Submixes/Metasounds etc.?**
+     
+At this time, as a solo developer, I am only able to support the development/maintenance of MIDI Mix Control for Audio Modulation mixes. I have many features planned for this plugin (you can check some of them on the roadmap below) for the foreseeable future, including supporting MIDI Controller to Submix control support, however it will largely depend on how much time I can justify spending on it from a financial standpoint. So, if you would like to see this plugin developed further, please buy, gift, spread the word, or you can support me directly via PayPal.
+
 ### 5.2 Contact Information
 
+For all questions, requests, feedbacks, please get in touch via contact at purepoetry dot studio
+
+### 5.3 Feature Roadmap
+
+Some of the features I am planning to develop and release to begin with in the near future,
+
+- Support other Audio Modulation values other than Volume
+- Add support for Submixes
+- Add support for using different MIDI Channels on the same device for better UX
+- Keep Fader/Knob assignment information per MIDI Controller and recall when MIDI Controller is selected again, instead of triggering Auto-Assign
+
+As long as it is being used/paid for, this plugin will be kept up-to-date with all current Unreal Engine 5 versions, and provide support and add new features.
 
 ## Change Log
 
 ### 6.1 Version History
 
-### 6.2 Change Summary
+1.0.0 - June 7th, 2024
+
+IT IS SHIPPED!
 
 
 Copyright Berrak Nil Boya, All Rights Reserved.
