@@ -39,6 +39,16 @@ Now please copy and paste the unzipped plugin folder inside the Marketplace dire
 
  - Now the final directory structure should be `D:\Program Files\Epic Games\UE_5.3\Engine\Plugins\Marketplace\MIDIMixControl`
 
+As MIDI Mix Control is made and structured as an engine plugin, now you can easily enable/disable it for your projects by using the Plugin window on your engine version. 
+
+![image](https://github.com/Pure-Poetry-Studio/Midi-Mix-Control/assets/6593585/a9eb50cd-2a34-4902-be39-b4476e443b71)
+
+ _make sure to restart the editor after you enable the plugin_
+
+![image](https://github.com/Pure-Poetry-Studio/Midi-Mix-Control/assets/6593585/1e35201b-25f4-49cc-8d9a-68b16d3c3e25)
+
+
+
 If you got the plugin from Epic Marketplace, after download just press the "Install to Engine" button and choose the right version matching your installed Unreal Engine 5 version.
 
 
