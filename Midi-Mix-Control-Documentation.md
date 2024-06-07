@@ -2,15 +2,13 @@
 
 ### 1.1 Purpose
 
-Midi Mix Control is an Unreal Engine 5 plugin that leverages the Editor Utility Widget system. It enables a user to control their audio modulation mixes with their midi controllers while also providing a user-friendly interface that provides real-time feedback.
-
-### 1.2 Scope
-
-### 1.3 Audience
+Midi Mix Control is an Unreal Engine 5 plugin that leverages the Editor Utility Widget system. It allows a user to control their audio modulation mixes with their midi controllers while also providing a user-friendly interface that provides real-time feedback.
 
 ## System Overview
 
 ### 2.1 Architecture
+
+Midi Mix Control is an Editor Utility Widget, it creates a bridge between Unreal Engine's MIDI Device Support, 
 
 ### 2.2 Technologies Used
 
