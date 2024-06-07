@@ -89,17 +89,23 @@ e.g. if you select the Test Control Bus Mix from the dropdown, and then touch th
 
 **IMPORTANT**
 
-While controller and fader assignments are preserved between editor sessions, thanks to the Save Plugin Settings option, it is important to be aware that when you select another controller, auto-assign mode will be on automatically, and you need to re-assign your fader/knobs again. e.g. if I switch from MPK to Novation on the dropdown, 
+While controller and fader assignments are preserved between editor sessions, thanks to the Save Plugin Settings option, it is important to be aware that when you select another controller, auto-assign mode will be on automatically, and you need to re-assign your fader/knobs again. e.g. if I switch from MPK to Novation on the dropdown...
 
 ![image](https://github.com/Pure-Poetry-Studio/Midi-Mix-Control/assets/6593585/3c986284-25e6-4331-afa6-deb5bd63ff2f)
 
 
-I need to touch the first fader I would like to assign to the first channel strip again. But as long as I save this new assignments by using the Save Plugin Settings button, it will be recalled when I re-open the Editor Utility Widget or the editor again. 
+...I need to touch the first fader I would like to assign to the first channel strip again. But as long as I save this new assignments by using the Save Plugin Settings button, it will be recalled when I re-open the Editor Utility Widget or the editor again. 
 
 
 ### 4.3 Troubleshooting
 
-I get Nothing To Load
+ **I get "Nothing To Load" notification on first load/subsequent loads.**
+
+ Please verify that your Control Bus Mix has a mix saved on mix Profile Index 0. When you first create a Control Bus Mix, it might not auto save the asset, or save the Mix to a profile, so it is necessary that you save it to Profile Index 0 to recall it on MIDI Mix Control's first load of the selected Control Bus Mix, as it automatically calls Profile Index 0 when there isn't a saved plugin data for preferred current Profile Index. 
+
+![image](https://github.com/Pure-Poetry-Studio/Midi-Mix-Control/assets/6593585/8d3a4c84-a3ba-489c-a1f2-08d04391fc63)
+
+Afterward, you can easily save different variations of your mix to other profile indexes by using the MIDI Mix Control interface itself.
 
 
 
