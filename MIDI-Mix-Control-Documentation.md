@@ -69,9 +69,9 @@ MIDI Mix Control has three main sections,
 - On bottom, you will see a dedicated row of channel strips, these channels are automatically populated from the selected Control Bus Mix during first load (if you have saved plugin data) or when a Control Bus Mix is selected from the dropdown. These channel strips react in real-time to the movements of your midi controller fader/knobs and can also be controlled via mouse pointer.
 
 
-### 5.2 Core Functionality
+### 4.2 Core Functionality
 
-#### 5.2.1 Save / Load Plugin Settings and Mix Profiles
+#### 4.2.1 Save / Load Plugin Settings and Mix Profiles
 
 On first load, you will get a Nothing To Load notification as you won't have any saved plugin data. 
 
@@ -79,7 +79,7 @@ It is vital to Save Plugin Settings before you close the Unreal Engine 5 editor.
 
 **Save Plugin Settings** and **Reset Plugin Settings** buttons are only enabled when the editor is not in Play mode,however you can still save your mix profile changes during playtime, by clicking the save button corresponding to the profile number of your choosing, when you reach a satisfactory mix. Please keep in mind, unless you save your mix profile changes during playtime, they will be lost when you stop the editor, so save your mix profiles before you press the stop button.
 
-#### 5.2.2 MIDI Controller Support
+#### 4.2.2 MIDI Controller Support
 
 When you first load a Control Bus Mix, the auto-assign mode for the faders/knobs on your controller will be on, at this point the first fader or knob you touch will be assigned to the first channel strip visible on the bottom section, and all faders/knobs will automatically be assigned sequentially. 
 
@@ -89,39 +89,32 @@ e.g. if you select the Test Control Bus Mix from the dropdown, and then touch th
 
 **IMPORTANT**
 
-While controller and fader assignments are preserved between editor sessions, thanks to the Save Plugin Settings option, it is important to be aware that when you select another controller, auto-assign mode will be on automatically, and you need to re-assign your fader/knobs again. e.g. if I switch from MPK to Novation on the dropdown, I need to touch the first fader I would like to assign to the first channel strip again. But as long as I save this new assignments by using the Save Plugin Settings button, it will be recalled when I re-open the Editor Utility Widget or the editor again. 
+While controller and fader assignments are preserved between editor sessions, thanks to the Save Plugin Settings option, it is important to be aware that when you select another controller, auto-assign mode will be on automatically, and you need to re-assign your fader/knobs again. e.g. if I switch from MPK to Novation on the dropdown, 
+
+![image](https://github.com/Pure-Poetry-Studio/Midi-Mix-Control/assets/6593585/3c986284-25e6-4331-afa6-deb5bd63ff2f)
 
 
-### 5.4 Advanced Features
-
-### 5.5 Troubleshooting
+I need to touch the first fader I would like to assign to the first channel strip again. But as long as I save this new assignments by using the Save Plugin Settings button, it will be recalled when I re-open the Editor Utility Widget or the editor again. 
 
 
+### 4.3 Troubleshooting
 
-## Release Notes
+I get Nothing To Load
 
-### 9.1 Release Notes
-
-### 9.2 Known Issues and Limitations
 
 
 ## Support and Maintenance
 
-### 10.1 Troubleshooting Guide
+### 5.1 Frequently Asked Questions (FAQs)
 
-### 10.2 Frequently Asked Questions (FAQs)
-
-### 10.3 Contact Information
+### 5.2 Contact Information
 
 
 ## Change Log
 
-### 11.1 Version History
+### 6.1 Version History
 
-### 11.2 Change Summary
+### 6.2 Change Summary
 
 
-
-## Glossary
-
-### 12.1 Terms and Definitions
+Copyright Berrak Nil Boya, All Rights Reserved.
