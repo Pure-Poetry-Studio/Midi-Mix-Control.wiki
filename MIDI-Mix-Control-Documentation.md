@@ -55,9 +55,22 @@ After download, just press the "Install to Engine" button and choose the right v
 
 ## Usage Guide
 
-If you would like a sample project you can test the plugin on to experience the steps outlined below, please [download the correct version of MIDI Mix Playground sample project here](https://drive.google.com/drive/folders/1XPoJcuZaC_ce81pPnAVX-dO0jBvkcc34) and open it in Unreal Engine.
+ - **_If you would like a sample project you can test the plugin on to experience the steps outlined below, please [download the correct version of MIDI Mix Playground sample project here](https://drive.google.com/drive/folders/1XPoJcuZaC_ce81pPnAVX-dO0jBvkcc34) and open it in Unreal Engine._**
 
 ### 4.1 User Interface Overview
+
+![image](https://github.com/Pure-Poetry-Studio/Midi-Mix-Control/assets/6593585/27944325-98ac-4273-8fb8-70b8dc21bec5)
+
+
+MIDI Mix Control has three main sections, 
+
+- On top left, you can find dedicated buttons to save/reset plugin settings, deactivating solo/all mixes, selecting different mixes to control, or change your midi controller and/or it's knob/fader assignment as necessary.
+- On top middle, you can see a grid of Control Bus Mix profiles, you can easily save/load profiles up to 10 (11, including the default profile) to test different gameplay/audio scenarios with click of a button. 
+- On bottom, you will see a dedicated row of channel strips, these channels are automatically populated from the selected Control Bus Mix during first load (if you have saved plugin data) or when a Control Bus Mix is selected from the dropdown. These channel strips react in real-time to the movements of your midi controller fader/knobs and can also be controlled via mouse pointer.
+
+
+
+
 
 ### 5.2 User Authentication
 
