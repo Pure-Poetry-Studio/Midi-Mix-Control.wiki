@@ -24,7 +24,22 @@ Unreal Engine versions: 5.3.2 or 5.4.2 (please make sure to download the correct
 
 ### 3.3 Installation Steps
 
+If you got the plugin from Itch.io, please follow the steps below,
 
+1. Unzip the plugin file you downloaded to a place of your choosing. 
+2. Go to the relevant engine plugin folder, depending on your engine version this will be `[Your Install Directory]\Epic Games\[Engine Version]\Engine\Plugins`
+
+ - For example, if my Unreal Engine version 5.3 is installed on my D drive, under Program Files, the correct directory would be `D:\Program Files\Epic Games\UE_5.3\Engine\Plugins`
+
+Once you are inside the Plugins folder, if you already have a Marketplace folder, navigate into that, and if you don't have one, please create one and open it. 
+ 
+ - Current directory would be `D:\Program Files\Epic Games\UE_5.3\Engine\Plugins\Marketplace`
+
+Now please copy and paste the unzipped plugin folder inside the Marketplace directory. Make sure the unzipped plugin has the structure of MIDIMixControl\[All Plugin Contents] and not another structure due to unzipping to a specific directory.
+
+ - Now the final directory structure should be `D:\Program Files\Epic Games\UE_5.3\Engine\Plugins\Marketplace\MIDIMixControl`
+
+If you got the plugin from Epic Marketplace, after download just press the "Install to Engine" button and choose the right version matching your installed Unreal Engine 5 version.
 
 
 ## Usage Guide
