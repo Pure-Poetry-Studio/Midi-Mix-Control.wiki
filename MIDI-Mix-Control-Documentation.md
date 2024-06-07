@@ -22,9 +22,9 @@ MIDI Control Surfaces: While MIDI Mix Control is made to work with external MIDI
 
 Unreal Engine versions: 5.3.2 or 5.4.2 (please make sure to download the correct version of the plugin to install into your engine)
 
-### 3.3 Installation Steps
+### 3.2 Installation Steps
 
-If you got the plugin from Itch.io, please follow the steps below,
+#### 3.2.1 Itch.io
 
 1. Unzip the plugin file you downloaded to a place of your choosing. 
 2. Go to the relevant engine plugin folder, depending on your engine version this will be `[Your Install Directory]\Epic Games\[Engine Version]\Engine\Plugins`
@@ -39,7 +39,7 @@ Now please copy and paste the unzipped plugin folder inside the Marketplace dire
 
  - Now the final directory structure should be `D:\Program Files\Epic Games\UE_5.3\Engine\Plugins\Marketplace\MIDIMixControl`
 
-As MIDI Mix Control is made and structured as an engine plugin, now you can easily enable/disable it for your projects by using the Plugin window on your engine version. 
+As MIDI Mix Control is made and structured as an engine plugin, now you can easily enable/disable it for your projects by using the Plugins window under Edit/Plugins from the toolbar. 
 
 ![image](https://github.com/Pure-Poetry-Studio/Midi-Mix-Control/assets/6593585/a9eb50cd-2a34-4902-be39-b4476e443b71)
 
@@ -49,7 +49,8 @@ As MIDI Mix Control is made and structured as an engine plugin, now you can easi
 
 
 
-If you got the plugin from Epic Marketplace, after download just press the "Install to Engine" button and choose the right version matching your installed Unreal Engine 5 version.
+#### 3.2.2 Epic Marketplace 
+After download, just press the "Install to Engine" button and choose the right version matching your installed Unreal Engine 5 version. The plugin will be installed, and you can easily enable/disable it from the Plugins window under Edit/Plugins from the toolbar.
 
 
 ## Usage Guide
