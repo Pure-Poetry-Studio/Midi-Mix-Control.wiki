@@ -12,31 +12,24 @@ MIDI Mix Control serves the user by easily creating a bridge between Unreal Engi
 
 ### 2.2 Dependencies
 
-Required Unreal Engine versions: 5.3.2 or 5.4.2 (please make sure to download the correct version of the plugin to install into your engine)
-
 Required plugins: MIDI Mix Control depends on Unreal Engine's official Audio Modulation, MIDI Device, Editor Scripting Utilities, and Sound Utilities plugins. As these dependencies are already embedded into the plugin descriptor, they are installed and enabled automatically during the installation of MIDI Mix Control. 
 
-MIDI Control Surfaces: While MIDI Mix Control is made to work with external MIDI controllers,
+MIDI Control Surfaces: While MIDI Mix Control is made to work with external MIDI controllers, it has a user-friendly interface to control and observe real-time changes in Control Bus Mix profiles the user selects. For this reason, theoretically it is possible to use this plugin without any MIDI controllers as well, but this approach is not recommended as there might be unpredictable bugs and behaviors occurring. 
 
 ## Installation Guide
 
 ### 3.1 Prerequisites
 
-### 3.2 System Requirements
+Unreal Engine versions: 5.3.2 or 5.4.2 (please make sure to download the correct version of the plugin to install into your engine)
 
 ### 3.3 Installation Steps
 
-## Configuration Guide
 
-### 4.1 Configuration Parameters
 
-### 4.2 Environment Setup
-
-### 4.3 External Services Integration
 
 ## Usage Guide
 
-### 5.1 User Interface Overview
+### 4.1 User Interface Overview
 
 ### 5.2 User Authentication
 
@@ -46,37 +39,14 @@ MIDI Control Surfaces: While MIDI Mix Control is made to work with external MIDI
 
 ### 5.5 Troubleshooting
 
-## API Documentation
 
-### 6.1 Endpoints
 
-### 6.2 Request and Response Formats
+## Release Notes
 
-### 6.3 Authentication and Authorization
+### 9.1 Release Notes
 
-## Database Schema
+### 9.2 Known Issues and Limitations
 
-### 7.1 Entity-Relationship Diagram
-
-### 7.2 Table Definitions
-
-### 7.3 Relationships and Constraints
-
-## Testing
-
-### 8.1 Test Plan
-
-### 8.2 Test Cases
-
-### 8.3 Test Results
-
-## Deployment
-
-### 9.1 Deployment Process
-
-### 9.2 Release Notes
-
-### 9.3 Known Issues and Limitations
 
 ## Support and Maintenance
 
@@ -86,11 +56,14 @@ MIDI Control Surfaces: While MIDI Mix Control is made to work with external MIDI
 
 ### 10.3 Contact Information
 
+
 ## Change Log
 
 ### 11.1 Version History
 
 ### 11.2 Change Summary
+
+
 
 ## Glossary
 
